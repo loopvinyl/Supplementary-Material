@@ -1,0 +1,1984 @@
+UNIVERSAL DATA ANALYSIS REPORT
+============================================================
+Analysis date: 2025-10-03 16:48:28
+File analyzed: /content/df_rem.xlsx
+
+✅ File successfully loaded
+📊 Dimensions: 12550 rows × 182 columns
+
+1. BASIC STRUCTURE ANALYSIS
+--------------------------------------------------
+Total rows: 12,550
+Total columns: 182
+Total cells: 2,284,100
+
+COLUMN NAMES AND DATA TYPES:
+   1. Ticker (object)
+   2. Year (int64)
+   3. SP_500_ESG_Index (int64)
+   4. Vel_cl (float64)
+   5. Name (object)
+   6. Sector (object)
+   7. Industry (object)
+   8. Country (object)
+   9. MarketCap (float64)
+  10. Employees (float64)
+  11. Description (object)
+  12. Website (object)
+  13. Address (object)
+  14. City (object)
+  15. State (object)
+  16. Zip (object)
+  17. Phone (object)
+  18. Currency (object)
+  19. QuoteType (object)
+  20. Tax Effect Of Unusual Items (float64)
+  21. Tax Rate For Calcs (float64)
+  22. Normalized EBITDA (float64)
+  23. Net Income From Continuing Operation Net Minority Interest (float64)
+  24. Reconciled Depreciation (float64)
+  25. Reconciled Cost Of Revenue (float64)
+  26. EBITDA (float64)
+  27. EBIT (float64)
+  28. Net Interest Income (float64)
+  29. Interest Expense (float64)
+  30. Interest Income (float64)
+  31. Normalized Income (float64)
+  32. Net Income From Continuing And Discontinued Operation (float64)
+  33. Total Expenses (float64)
+  34. Total Operating Income As Reported (float64)
+  35. Diluted Average Shares (float64)
+  36. Basic Average Shares (float64)
+  37. Diluted EPS (float64)
+  38. Basic EPS (float64)
+  39. Diluted NI Availto Com Stockholders (float64)
+  40. Net Income Common Stockholders (float64)
+  41. Net Income (float64)
+  42. Net Income Including Noncontrolling Interests (float64)
+  43. Net Income Continuous Operations (float64)
+  44. Tax Provision (float64)
+  45. Pretax Income (float64)
+  46. Other Income Expense (float64)
+  47. Other Non Operating Income Expenses (float64)
+  48. Selling General And Administration (float64)
+  49. Research And Development (float64)
+  50. Operating Income (float64)
+  51. Operating Expense (float64)
+  52. Interest Expense Non Operating (float64)
+  53. Operating Revenue (float64)
+  54. S (float64)
+  55. Cost Of Revenue (float64)
+  56. Gross Profit (float64)
+  57. Total Debt (float64)
+  58. Net Debt (float64)
+  59. Tangible Book Value (float64)
+  60. Invested Capital (float64)
+  61. Working Capital (float64)
+  62. Net Tangible Assets (float64)
+  63. Common Stock Equity (float64)
+  64. Total Capitalization (float64)
+  65. Total Equity Gross Minority Interest (float64)
+  66. Stockholders Equity (float64)
+  67. Gains Losses Not Affecting Retained Earnings (float64)
+  68. Retained Earnings (float64)
+  69. Capital Stock (float64)
+  70. Ordinary Shares Number (float64)
+  71. Share Issued (float64)
+  72. Total Liabilities Net Minority Interest (float64)
+  73. Total Non Current Liabilities Net Minority Interest (float64)
+  74. Other Non Current Liabilities (float64)
+  75. Long Term Debt And Capital Lease Obligation (float64)
+  76. Long Term Debt (float64)
+  77. Current Liabilities (float64)
+  78. Other Current Liabilities (float64)
+  79. Current Deferred Liabilities (float64)
+  80. Current Deferred Revenue (float64)
+  81. Current Debt And Capital Lease Obligation (float64)
+  82. Current Debt (float64)
+  83. Other Current Borrowings (float64)
+  84. Payables And Accrued Expenses (float64)
+  85. Accounts Payable (float64)
+  86. Total_Assets (float64)
+  87. Total Non Current Assets (float64)
+  88. Other Non Current Assets (float64)
+  89. Non Current Deferred Assets (float64)
+  90. Investments And Advances (float64)
+  91. Net PPE (float64)
+  92. Accumulated Depreciation (float64)
+  93. Gross PPE (float64)
+  94. Leases (float64)
+  95. Other Properties (float64)
+  96. Machinery Furniture Equipment (float64)
+  97. Land And Improvements (float64)
+  98. Properties (float64)
+  99. Current Assets (float64)
+  100. Other Current Assets (float64)
+  101. Inventory (float64)
+  102. Accounts Receivable (float64)
+  103. Cash Cash Equivalents And Short Term Investments (float64)
+  104. Other Short Term Investments (float64)
+  105. Cash And Cash Equivalents (float64)
+  106. Free Cash Flow (float64)
+  107. Repayment Of Debt (float64)
+  108. Issuance Of Debt (float64)
+  109. Issuance Of Capital Stock (float64)
+  110. Repurchase Of Capital Stock (float64)
+  111. Capital Expenditure (float64)
+  112. End Cash Position (float64)
+  113. Beginning Cash Position (float64)
+  114. Changes In Cash (float64)
+  115. Financing Cash Flow (float64)
+  116. Investing Cash Flow (float64)
+  117. CFO (float64)
+  118. beta (float64)
+  119. lastPrice (float64)
+  120. lastVolume (float64)
+  121. price52WeekHigh (float64)
+  122. price52WeekLow (float64)
+  123. trailingPE (float64)
+  124. forwardPE (float64)
+  125. priceToSalesTrailing12Months (float64)
+  126. priceToBook (float64)
+  127. dividendYield (float64)
+  128. dividendRate (float64)
+  129. dividendsLast12Months (float64)
+  130. lastDividendDate (object)
+  131. lastDividendAmount (float64)
+  132. payoutRatio (float64)
+  133. fiveYearAvgDividendYield (float64)
+  134. returnOnAssets (float64)
+  135. returnOnEquity (float64)
+  136. debtToEquity (float64)
+  137. currentRatio (float64)
+  138. quickRatio (float64)
+  139. profitMargins (float64)
+  140. earningsQuarterlyGrowth (float64)
+  141. numberOfAnalystOpinions (float64)
+  142. recommendationKey (object)
+  143. targetMeanPrice (float64)
+  144. targetHighPrice (float64)
+  145. targetLowPrice (float64)
+  146. 52WeekChange (float64)
+  147. SandP52WeekChange (float64)
+  148. lastSplitDate (object)
+  149. lastSplitRatio (object)
+  150. totalSplits (int64)
+  151. averageVolume30Days (float64)
+  152. enterpriseToRevenue (float64)
+  153. enterpriseToEbitda (float64)
+  154. bookValue (float64)
+  155. lastSplitFactor (object)
+  156. quoteType (object)
+  157. currency (object)
+  158. fullTimeEmployees (float64)
+  159. longBusinessSummary (object)
+  160. ipoDate_y (object)
+  161. exchange_y (object)
+  162. PPE (float64)
+  163. VaR_95 (float64)
+  164. log_total_accruals (float64)
+  165. TA_scaled (float64)
+  166. REV_AR_scaled (float64)
+  167. PPE_scaled (float64)
+  168. ROA_calc (float64)
+  169. DA (float64)
+  170. Total_Assets_lag (float64)
+  171. Operating_Revenue_lag (float64)
+  172. delta_Operating_Revenue (float64)
+  173. delta_Operating_Revenue_lag (float64)
+  174. Operating Revenue_deflated (float64)
+  175. Cost Of Revenue_deflated (float64)
+  176. Operating Expense_deflated (float64)
+  177. delta_Operating_Revenue_deflated (float64)
+  178. delta_Operating_Revenue_lag_deflated (float64)
+  179. inv_Total_Assets_lag (float64)
+  180. Ab_Prod (float64)
+  181. Ab_Exp (float64)
+  182. REM (float64)
+
+2. DATA QUALITY ANALYSIS
+--------------------------------------------------
+COLUMN COMPLETENESS ANALYSIS:
+   ✅ Ticker: 12,550/12,550 (100.0%) - object - 3333 unique
+   ✅ Year: 12,550/12,550 (100.0%) - int64 - 4 unique
+   ✅ SP_500_ESG_Index: 12,550/12,550 (100.0%) - int64 - 2 unique
+   ✅ Vel_cl: 12,550/12,550 (100.0%) - float64 - 12342 unique
+   ✅ Name: 12,538/12,550 (99.9%) - object - 3267 unique
+   ✅ Sector: 12,539/12,550 (99.9%) - object - 11 unique
+   ✅ Industry: 12,539/12,550 (99.9%) - object - 143 unique
+   ✅ Country: 12,539/12,550 (99.9%) - object - 48 unique
+   ✅ MarketCap: 12,494/12,550 (99.6%) - float64 - 3307 unique
+   ✅ Employees: 11,710/12,550 (93.3%) - float64 - 1776 unique
+   ✅ Description: 12,512/12,550 (99.7%) - object - 3261 unique
+   ✅ Website: 12,471/12,550 (99.4%) - object - 3251 unique
+   ✅ Address: 12,535/12,550 (99.9%) - object - 3110 unique
+   ✅ City: 12,535/12,550 (99.9%) - object - 1067 unique
+   ⚠️ State: 10,834/12,550 (86.3%) - object - 67 unique
+   ✅ Zip: 12,366/12,550 (98.5%) - object - 2108 unique
+   ✅ Phone: 12,391/12,550 (98.7%) - object - 3196 unique
+   ✅ Currency: 12,550/12,550 (100.0%) - object - 1 unique
+   ✅ QuoteType: 12,550/12,550 (100.0%) - object - 2 unique
+   ✅ Tax Effect Of Unusual Items: 12,521/12,550 (99.8%) - float64 - 7898 unique
+   ✅ Tax Rate For Calcs: 12,521/12,550 (99.8%) - float64 - 3037 unique
+   ⚠️ Normalized EBITDA: 10,525/12,550 (83.9%) - float64 - 10160 unique
+   ✅ Net Income From Continuing Operation Net Minority Interest: 12,521/12,550 (99.8%) - float64 - 11918 unique
+   ✅ Reconciled Depreciation: 12,124/12,550 (96.6%) - float64 - 10633 unique
+   ⚠️ Reconciled Cost Of Revenue: 9,673/12,550 (77.1%) - float64 - 9318 unique
+   ⚠️ EBITDA: 10,525/12,550 (83.9%) - float64 - 10182 unique
+   ⚠️ EBIT: 10,831/12,550 (86.3%) - float64 - 10390 unique
+   ✅ Net Interest Income: 12,118/12,550 (96.6%) - float64 - 10371 unique
+   ⚠️ Interest Expense: 10,903/12,550 (86.9%) - float64 - 8905 unique
+   ⚠️ Interest Income: 8,307/12,550 (66.2%) - float64 - 6175 unique
+   ✅ Normalized Income: 12,521/12,550 (99.8%) - float64 - 12247 unique
+   ✅ Net Income From Continuing And Discontinued Operation: 12,521/12,550 (99.8%) - float64 - 11934 unique
+   ⚠️ Total Expenses: 10,861/12,550 (86.5%) - float64 - 10599 unique
+   ⚠️ Total Operating Income As Reported: 9,200/12,550 (73.3%) - float64 - 8906 unique
+   ✅ Diluted Average Shares: 12,389/12,550 (98.7%) - float64 - 11635 unique
+   ✅ Basic Average Shares: 12,388/12,550 (98.7%) - float64 - 11651 unique
+   ✅ Diluted EPS: 12,388/12,550 (98.7%) - float64 - 3685 unique
+   ✅ Basic EPS: 12,388/12,550 (98.7%) - float64 - 4090 unique
+   ✅ Diluted NI Availto Com Stockholders: 12,521/12,550 (99.8%) - float64 - 11914 unique
+   ✅ Net Income Common Stockholders: 12,521/12,550 (99.8%) - float64 - 11917 unique
+   ✅ Net Income: 12,521/12,550 (99.8%) - float64 - 11934 unique
+   ✅ Net Income Including Noncontrolling Interests: 12,521/12,550 (99.8%) - float64 - 11936 unique
+   ✅ Net Income Continuous Operations: 12,521/12,550 (99.8%) - float64 - 11907 unique
+   ✅ Tax Provision: 11,403/12,550 (90.9%) - float64 - 9011 unique
+   ✅ Pretax Income: 12,521/12,550 (99.8%) - float64 - 11963 unique
+   ⚠️ Other Income Expense: 10,130/12,550 (80.7%) - float64 - 8550 unique
+   ⚠️ Other Non Operating Income Expenses: 7,698/12,550 (61.3%) - float64 - 5413 unique
+   ✅ Selling General And Administration: 12,030/12,550 (95.9%) - float64 - 11422 unique
+   ❌ Research And Development: 4,646/12,550 (37.0%) - float64 - 4465 unique
+   ⚠️ Operating Income: 10,529/12,550 (83.9%) - float64 - 10137 unique
+   ⚠️ Operating Expense: 10,755/12,550 (85.7%) - float64 - 10361 unique
+   ⚠️ Interest Expense Non Operating: 9,252/12,550 (73.7%) - float64 - 7410 unique
+   ✅ Operating Revenue: 12,521/12,550 (99.8%) - float64 - 11565 unique
+   ✅ S: 12,521/12,550 (99.8%) - float64 - 11576 unique
+   ⚠️ Cost Of Revenue: 9,673/12,550 (77.1%) - float64 - 9317 unique
+   ⚠️ Gross Profit: 9,679/12,550 (77.1%) - float64 - 9337 unique
+   ✅ Total Debt: 12,177/12,550 (97.0%) - float64 - 11623 unique
+   ⚠️ Net Debt: 7,842/12,550 (62.5%) - float64 - 7565 unique
+   ✅ Tangible Book Value: 12,521/12,550 (99.8%) - float64 - 12192 unique
+   ✅ Invested Capital: 12,422/12,550 (99.0%) - float64 - 12124 unique
+   ⚠️ Working Capital: 10,529/12,550 (83.9%) - float64 - 10171 unique
+   ✅ Net Tangible Assets: 12,521/12,550 (99.8%) - float64 - 12154 unique
+   ✅ Common Stock Equity: 12,521/12,550 (99.8%) - float64 - 12186 unique
+   ✅ Total Capitalization: 12,398/12,550 (98.8%) - float64 - 12100 unique
+   ✅ Total Equity Gross Minority Interest: 12,521/12,550 (99.8%) - float64 - 12190 unique
+   ✅ Stockholders Equity: 12,521/12,550 (99.8%) - float64 - 12053 unique
+   ⚠️ Gains Losses Not Affecting Retained Earnings: 10,078/12,550 (80.3%) - float64 - 8393 unique
+   ✅ Retained Earnings: 12,281/12,550 (97.9%) - float64 - 11962 unique
+   ✅ Capital Stock: 12,369/12,550 (98.6%) - float64 - 5651 unique
+   ✅ Ordinary Shares Number: 12,515/12,550 (99.7%) - float64 - 11826 unique
+   ✅ Share Issued: 12,515/12,550 (99.7%) - float64 - 11050 unique
+   ✅ Total Liabilities Net Minority Interest: 12,521/12,550 (99.8%) - float64 - 12207 unique
+   ⚠️ Total Non Current Liabilities Net Minority Interest: 10,529/12,550 (83.9%) - float64 - 9979 unique
+   ⚠️ Other Non Current Liabilities: 7,710/12,550 (61.4%) - float64 - 6450 unique
+   ✅ Long Term Debt And Capital Lease Obligation: 11,977/12,550 (95.4%) - float64 - 11300 unique
+   ⚠️ Long Term Debt: 9,403/12,550 (74.9%) - float64 - 8861 unique
+   ⚠️ Current Liabilities: 10,529/12,550 (83.9%) - float64 - 10215 unique
+   ❌ Other Current Liabilities: 5,703/12,550 (45.4%) - float64 - 4841 unique
+   ⚠️ Current Deferred Liabilities: 6,632/12,550 (52.8%) - float64 - 5748 unique
+   ⚠️ Current Deferred Revenue: 6,468/12,550 (51.5%) - float64 - 5632 unique
+   ⚠️ Current Debt And Capital Lease Obligation: 10,298/12,550 (82.1%) - float64 - 8530 unique
+   ⚠️ Current Debt: 7,204/12,550 (57.4%) - float64 - 5467 unique
+   ❌ Other Current Borrowings: 5,617/12,550 (44.8%) - float64 - 4271 unique
+   ✅ Payables And Accrued Expenses: 11,638/12,550 (92.7%) - float64 - 11025 unique
+   ⚠️ Accounts Payable: 11,262/12,550 (89.7%) - float64 - 10321 unique
+   ✅ Total_Assets: 12,521/12,550 (99.8%) - float64 - 12228 unique
+   ⚠️ Total Non Current Assets: 10,530/12,550 (83.9%) - float64 - 10234 unique
+   ⚠️ Other Non Current Assets: 9,158/12,550 (73.0%) - float64 - 7674 unique
+   ❌ Non Current Deferred Assets: 5,539/12,550 (44.1%) - float64 - 4666 unique
+   ⚠️ Investments And Advances: 6,649/12,550 (53.0%) - float64 - 5816 unique
+   ✅ Net PPE: 11,810/12,550 (94.1%) - float64 - 11260 unique
+   ⚠️ Accumulated Depreciation: 10,886/12,550 (86.7%) - float64 - 10394 unique
+   ✅ Gross PPE: 11,492/12,550 (91.6%) - float64 - 11079 unique
+   ❌ Leases: 5,376/12,550 (42.8%) - float64 - 4512 unique
+   ⚠️ Other Properties: 9,776/12,550 (77.9%) - float64 - 8998 unique
+   ⚠️ Machinery Furniture Equipment: 9,673/12,550 (77.1%) - float64 - 9029 unique
+   ❌ Land And Improvements: 5,862/12,550 (46.7%) - float64 - 4162 unique
+   ⚠️ Properties: 8,132/12,550 (64.8%) - float64 - 604 unique
+   ⚠️ Current Assets: 10,530/12,550 (83.9%) - float64 - 10246 unique
+   ⚠️ Other Current Assets: 8,480/12,550 (67.6%) - float64 - 7126 unique
+   ⚠️ Inventory: 7,086/12,550 (56.5%) - float64 - 6596 unique
+   ⚠️ Accounts Receivable: 10,944/12,550 (87.2%) - float64 - 10123 unique
+   ⚠️ Cash Cash Equivalents And Short Term Investments: 10,858/12,550 (86.5%) - float64 - 10285 unique
+   ❌ Other Short Term Investments: 5,767/12,550 (46.0%) - float64 - 4899 unique
+   ✅ Cash And Cash Equivalents: 12,502/12,550 (99.6%) - float64 - 11755 unique
+   ✅ Free Cash Flow: 12,525/12,550 (99.8%) - float64 - 11930 unique
+   ⚠️ Repayment Of Debt: 10,997/12,550 (87.6%) - float64 - 8145 unique
+   ⚠️ Issuance Of Debt: 10,146/12,550 (80.8%) - float64 - 5914 unique
+   ⚠️ Issuance Of Capital Stock: 6,294/12,550 (50.2%) - float64 - 3723 unique
+   ⚠️ Repurchase Of Capital Stock: 8,466/12,550 (67.5%) - float64 - 5488 unique
+   ✅ Capital Expenditure: 11,381/12,550 (90.7%) - float64 - 9715 unique
+   ✅ End Cash Position: 12,520/12,550 (99.8%) - float64 - 11788 unique
+   ✅ Beginning Cash Position: 12,524/12,550 (99.8%) - float64 - 11827 unique
+   ✅ Changes In Cash: 12,511/12,550 (99.7%) - float64 - 11461 unique
+   ✅ Financing Cash Flow: 12,508/12,550 (99.7%) - float64 - 11782 unique
+   ✅ Investing Cash Flow: 12,289/12,550 (97.9%) - float64 - 11434 unique
+   ✅ CFO: 12,486/12,550 (99.5%) - float64 - 11955 unique
+   ✅ beta: 12,373/12,550 (98.6%) - float64 - 1710 unique
+   ✅ lastPrice: 12,539/12,550 (99.9%) - float64 - 3059 unique
+   ✅ lastVolume: 12,539/12,550 (99.9%) - float64 - 3285 unique
+   ✅ price52WeekHigh: 12,539/12,550 (99.9%) - float64 - 2854 unique
+   ✅ price52WeekLow: 12,539/12,550 (99.9%) - float64 - 2739 unique
+   ⚠️ trailingPE: 8,142/12,550 (64.9%) - float64 - 2122 unique
+   ✅ forwardPE: 11,456/12,550 (91.3%) - float64 - 3022 unique
+   ✅ priceToSalesTrailing12Months: 11,890/12,550 (94.7%) - float64 - 3147 unique
+   ✅ priceToBook: 12,505/12,550 (99.6%) - float64 - 3318 unique
+   ⚠️ dividendYield: 6,342/12,550 (50.5%) - float64 - 732 unique
+   ⚠️ dividendRate: 6,342/12,550 (50.5%) - float64 - 369 unique
+   ✅ dividendsLast12Months: 12,550/12,550 (100.0%) - float64 - 730 unique
+   ⚠️ lastDividendDate: 7,709/12,550 (61.4%) - object - 468 unique
+   ✅ lastDividendAmount: 12,550/12,550 (100.0%) - float64 - 540 unique
+   ✅ payoutRatio: 12,437/12,550 (99.1%) - float64 - 1415 unique
+   ⚠️ fiveYearAvgDividendYield: 6,366/12,550 (50.7%) - float64 - 728 unique
+   ✅ returnOnAssets: 12,437/12,550 (99.1%) - float64 - 2987 unique
+   ✅ returnOnEquity: 11,726/12,550 (93.4%) - float64 - 2974 unique
+   ⚠️ debtToEquity: 10,112/12,550 (80.6%) - float64 - 2611 unique
+   ⚠️ currentRatio: 11,274/12,550 (89.8%) - float64 - 2182 unique
+   ⚠️ quickRatio: 11,274/12,550 (89.8%) - float64 - 2044 unique
+   ✅ profitMargins: 12,539/12,550 (99.9%) - float64 - 2849 unique
+   ⚠️ earningsQuarterlyGrowth: 7,308/12,550 (58.2%) - float64 - 1217 unique
+   ⚠️ numberOfAnalystOpinions: 10,573/12,550 (84.2%) - float64 - 48 unique
+   ✅ recommendationKey: 12,539/12,550 (99.9%) - object - 6 unique
+   ⚠️ targetMeanPrice: 10,573/12,550 (84.2%) - float64 - 2000 unique
+   ⚠️ targetHighPrice: 10,573/12,550 (84.2%) - float64 - 657 unique
+   ⚠️ targetLowPrice: 10,573/12,550 (84.2%) - float64 - 627 unique
+   ✅ 52WeekChange: 12,539/12,550 (99.9%) - float64 - 3305 unique
+   ✅ SandP52WeekChange: 12,539/12,550 (99.9%) - float64 - 1 unique
+   ⚠️ lastSplitDate: 7,309/12,550 (58.2%) - object - 1609 unique
+   ✅ lastSplitRatio: 12,550/12,550 (100.0%) - object - 296 unique
+   ✅ totalSplits: 12,550/12,550 (100.0%) - int64 - 24 unique
+   ✅ averageVolume30Days: 12,539/12,550 (99.9%) - float64 - 3329 unique
+   ✅ enterpriseToRevenue: 11,876/12,550 (94.6%) - float64 - 2669 unique
+   ⚠️ enterpriseToEbitda: 10,570/12,550 (84.2%) - float64 - 2734 unique
+   ✅ bookValue: 12,519/12,550 (99.8%) - float64 - 3153 unique
+   ⚠️ lastSplitFactor: 7,314/12,550 (58.3%) - object - 303 unique
+   ✅ quoteType: 12,550/12,550 (100.0%) - object - 2 unique
+   ✅ currency: 12,550/12,550 (100.0%) - object - 1 unique
+   ✅ fullTimeEmployees: 11,710/12,550 (93.3%) - float64 - 1776 unique
+   ✅ longBusinessSummary: 12,512/12,550 (99.7%) - object - 3261 unique
+   ✅ ipoDate_y: 12,511/12,550 (99.7%) - object - 2125 unique
+   ✅ exchange_y: 12,511/12,550 (99.7%) - object - 5 unique
+   ✅ PPE: 11,810/12,550 (94.1%) - float64 - 11260 unique
+   ✅ VaR_95: 12,532/12,550 (99.9%) - float64 - 12522 unique
+   ✅ log_total_accruals: 12,481/12,550 (99.5%) - float64 - 11544 unique
+   ⚠️ TA_scaled: 9,156/12,550 (73.0%) - float64 - 8975 unique
+   ⚠️ REV_AR_scaled: 7,971/12,550 (63.5%) - float64 - 7813 unique
+   ⚠️ PPE_scaled: 8,656/12,550 (69.0%) - float64 - 8458 unique
+   ✅ ROA_calc: 12,437/12,550 (99.1%) - float64 - 2987 unique
+   ⚠️ DA: 7,064/12,550 (56.3%) - float64 - 6953 unique
+   ⚠️ Total_Assets_lag: 9,188/12,550 (73.2%) - float64 - 8980 unique
+   ⚠️ Operating_Revenue_lag: 9,189/12,550 (73.2%) - float64 - 8511 unique
+   ⚠️ delta_Operating_Revenue: 9,189/12,550 (73.2%) - float64 - 8381 unique
+   ⚠️ delta_Operating_Revenue_lag: 9,188/12,550 (73.2%) - float64 - 8380 unique
+   ⚠️ Operating Revenue_deflated: 9,185/12,550 (73.2%) - float64 - 8574 unique
+   ⚠️ Cost Of Revenue_deflated: 7,084/12,550 (56.4%) - float64 - 6902 unique
+   ⚠️ Operating Expense_deflated: 7,868/12,550 (62.7%) - float64 - 7734 unique
+   ⚠️ delta_Operating_Revenue_deflated: 9,185/12,550 (73.2%) - float64 - 8626 unique
+   ❌ delta_Operating_Revenue_lag_deflated: 5,869/12,550 (46.8%) - float64 - 5521 unique
+   ⚠️ inv_Total_Assets_lag: 9,188/12,550 (73.2%) - float64 - 8980 unique
+   ❌ Ab_Prod: 4,504/12,550 (35.9%) - float64 - 4431 unique
+   ❌ Ab_Exp: 4,504/12,550 (35.9%) - float64 - 4431 unique
+   ❌ REM: 4,504/12,550 (35.9%) - float64 - 4431 unique
+
+3. NUMERICAL DATA ANALYSIS
+--------------------------------------------------
+Numerical columns found: 158
+
+📊 Year:
+   • Non-null: 12,550
+   • Min: 2,021.00
+   • Max: 2,024.00
+   • Mean: 2,022.55
+   • Median: 2,023.00
+   • Std: 1.10
+   • Zero values: 0
+
+📊 SP_500_ESG_Index:
+   • Non-null: 12,550
+   • Min: 0.00
+   • Max: 1.00
+   • Mean: 0.08
+   • Median: 0.00
+   • Std: 0.27
+   • Zero values: 11,557
+
+📊 Vel_cl:
+   • Non-null: 12,550
+   • Min: -658.98
+   • Max: 38.98
+   • Mean: -0.01
+   • Median: 0.04
+   • Std: 6.32
+   • Zero values: 209
+
+📊 MarketCap:
+   • Non-null: 12,494
+   • Min: 1,504,295.00
+   • Max: 4,344,235,163,648.00
+   • Mean: 22,240,254,654.54
+   • Median: 1,492,672,064.00
+   • Std: 156,837,005,235.64
+   • Zero values: 0
+
+📊 Employees:
+   • Non-null: 11,710
+   • Min: 1.00
+   • Max: 1,768,642.00
+   • Mean: 15,129.11
+   • Median: 1,692.00
+   • Std: 59,733.81
+   • Zero values: 0
+
+📊 Tax Effect Of Unusual Items:
+   • Non-null: 12,521
+   • Min: -1,478,046,115,838.59
+   • Max: 1,655,957,609,586.04
+   • Mean: 242,114,074.24
+   • Median: 0.00
+   • Std: 29,381,809,384.26
+   • Zero values: 4,342
+
+📊 Tax Rate For Calcs:
+   • Non-null: 12,521
+   • Min: 0.00
+   • Max: 0.40
+   • Mean: 0.17
+   • Median: 0.21
+   • Std: 0.10
+   • Zero values: 1,387
+
+📊 Normalized EBITDA:
+   • Non-null: 10,525
+   • Min: -18,223,999,000,000.00
+   • Max: 79,818,000,000,000.00
+   • Mean: 69,782,856,127.56
+   • Median: 143,050,858.00
+   • Std: 1,948,873,350,186.92
+   • Zero values: 0
+
+📊 Net Income From Continuing Operation Net Minority Interest:
+   • Non-null: 12,521
+   • Min: -24,466,853,000,000.00
+   • Max: 31,604,781,000,000.00
+   • Mean: 22,363,292,249.84
+   • Median: 39,427,000.00
+   • Std: 644,985,097,085.14
+   • Zero values: 0
+
+📊 Reconciled Depreciation:
+   • Non-null: 12,124
+   • Min: -1,507,000,000.00
+   • Max: 33,129,000,000,000.00
+   • Mean: 28,336,947,696.15
+   • Median: 42,361,500.00
+   • Std: 694,198,674,302.76
+   • Zero values: 37
+
+📊 Reconciled Cost Of Revenue:
+   • Non-null: 9,673
+   • Min: -1,146,000.00
+   • Max: 88,776,640,000,000.00
+   • Mean: 143,083,976,590.25
+   • Median: 598,901,000.00
+   • Std: 2,720,072,129,579.67
+   • Zero values: 104
+
+📊 EBITDA:
+   • Non-null: 10,525
+   • Min: -18,563,661,000,000.00
+   • Max: 79,847,000,000,000.00
+   • Mean: 68,837,703,370.52
+   • Median: 127,825,000.00
+   • Std: 1,936,536,854,579.11
+   • Zero values: 0
+
+📊 EBIT:
+   • Non-null: 10,831
+   • Min: -31,025,073,000,000.00
+   • Max: 61,684,522,000,000.00
+   • Mean: 37,451,487,638.56
+   • Median: 69,314,000.00
+   • Std: 1,284,583,435,086.76
+   • Zero values: 0
+
+📊 Net Interest Income:
+   • Non-null: 12,118
+   • Min: -8,619,553,000,000.00
+   • Max: 19,799,176,000,000.00
+   • Mean: 15,875,472,312.59
+   • Median: -4,849,500.00
+   • Std: 486,697,984,618.51
+   • Zero values: 57
+
+📊 Interest Expense:
+   • Non-null: 10,903
+   • Min: -34,500,000.00
+   • Max: 22,632,430,000,000.00
+   • Mean: 33,444,639,702.89
+   • Median: 33,534,000.00
+   • Std: 585,648,886,201.37
+   • Zero values: 210
+
+📊 Interest Income:
+   • Non-null: 8,307
+   • Min: -4,328,000,000.00
+   • Max: 36,467,471,000,000.00
+   • Mean: 67,225,333,555.41
+   • Median: 9,105,000.00
+   • Std: 1,145,043,798,448.43
+   • Zero values: 146
+
+📊 Normalized Income:
+   • Non-null: 12,521
+   • Min: -24,221,677,101,952.70
+   • Max: 32,302,754,900,000.00
+   • Mean: 22,237,015,167.53
+   • Median: 43,454,637.83
+   • Std: 652,103,809,942.71
+   • Zero values: 0
+
+📊 Net Income From Continuing And Discontinued Operation:
+   • Non-null: 12,521
+   • Min: -24,466,853,000,000.00
+   • Max: 31,604,781,000,000.00
+   • Mean: 22,664,825,443.25
+   • Median: 40,324,000.00
+   • Std: 645,955,751,827.38
+   • Zero values: 0
+
+📊 Total Expenses:
+   • Non-null: 10,861
+   • Min: -22,472,000,000.00
+   • Max: 107,282,000,000,000.00
+   • Mean: 184,032,416,970.57
+   • Median: 831,817,316.84
+   • Std: 3,555,859,780,040.14
+   • Zero values: 0
+
+📊 Total Operating Income As Reported:
+   • Non-null: 9,200
+   • Min: -32,240,531,000,000.00
+   • Max: 60,229,753,000,000.00
+   • Mean: 39,985,013,688.95
+   • Median: 37,141,813.50
+   • Std: 1,349,138,431,127.10
+   • Zero values: 0
+
+📊 Diluted Average Shares:
+   • Non-null: 12,389
+   • Min: 4.00
+   • Max: 25,350,000,000.00
+   • Mean: 274,873,055.50
+   • Median: 54,281,998.00
+   • Std: 1,075,903,551.68
+   • Zero values: 0
+
+📊 Basic Average Shares:
+   • Non-null: 12,388
+   • Min: 4.00
+   • Max: 24,960,000,000.00
+   • Mean: 271,651,355.24
+   • Median: 53,621,244.00
+   • Std: 1,067,141,274.41
+   • Zero values: 0
+
+📊 Diluted EPS:
+   • Non-null: 12,388
+   • Min: -241,223,546.25
+   • Max: 66,412.00
+   • Mean: -30,290.49
+   • Median: 1.02
+   • Std: 2,461,968.01
+   • Zero values: 12
+
+📊 Basic EPS:
+   • Non-null: 12,388
+   • Min: -241,223,546.25
+   • Max: 66,412.00
+   • Mean: -30,282.03
+   • Median: 1.05
+   • Std: 2,461,967.22
+   • Zero values: 10
+
+📊 Diluted NI Availto Com Stockholders:
+   • Non-null: 12,521
+   • Min: -24,466,853,000,000.00
+   • Max: 31,604,781,000,000.00
+   • Mean: 22,360,270,021.90
+   • Median: 39,000,000.00
+   • Std: 644,648,285,325.73
+   • Zero values: 1
+
+📊 Net Income Common Stockholders:
+   • Non-null: 12,521
+   • Min: -24,466,853,000,000.00
+   • Max: 31,604,781,000,000.00
+   • Mean: 22,358,700,410.17
+   • Median: 38,460,000.00
+   • Std: 644,699,468,798.85
+   • Zero values: 1
+
+📊 Net Income:
+   • Non-null: 12,521
+   • Min: -24,466,853,000,000.00
+   • Max: 31,604,781,000,000.00
+   • Mean: 22,664,632,885.14
+   • Median: 40,324,000.00
+   • Std: 645,955,756,198.22
+   • Zero values: 0
+
+📊 Net Income Including Noncontrolling Interests:
+   • Non-null: 12,521
+   • Min: -24,429,108,000,000.00
+   • Max: 35,199,480,000,000.00
+   • Mean: 27,224,238,896.48
+   • Median: 41,545,000.00
+   • Std: 781,403,100,921.93
+   • Zero values: 0
+
+📊 Net Income Continuous Operations:
+   • Non-null: 12,521
+   • Min: -24,429,108,000,000.00
+   • Max: 35,199,480,000,000.00
+   • Mean: 26,922,753,583.99
+   • Median: 40,347,000.00
+   • Std: 779,994,568,271.83
+   • Zero values: 0
+
+📊 Tax Provision:
+   • Non-null: 11,403
+   • Min: -9,414,511,000,000.00
+   • Max: 18,963,938,000,000.00
+   • Mean: 11,231,452,553.73
+   • Median: 12,349,000.00
+   • Std: 325,694,360,868.50
+   • Zero values: 522
+
+📊 Pretax Income:
+   • Non-null: 12,521
+   • Min: -33,843,619,000,000.00
+   • Max: 54,163,418,000,000.00
+   • Mean: 37,132,514,736.21
+   • Median: 50,661,000.00
+   • Std: 1,080,394,116,771.76
+   • Zero values: 0
+
+📊 Other Income Expense:
+   • Non-null: 10,130
+   • Min: -6,269,000,000,000.00
+   • Max: 3,404,000,000,000.00
+   • Mean: 539,598,465.77
+   • Median: -87,500.00
+   • Std: 90,259,326,109.53
+   • Zero values: 0
+
+📊 Other Non Operating Income Expenses:
+   • Non-null: 7,698
+   • Min: -3,306,755,066,000.00
+   • Max: 1,420,513,000,000.00
+   • Mean: -2,492,540,075.96
+   • Median: 207,000.00
+   • Std: 79,159,009,802.66
+   • Zero values: 0
+
+📊 Selling General And Administration:
+   • Non-null: 12,030
+   • Min: -1,054,000,000.00
+   • Max: 25,952,000,000,000.00
+   • Mean: 32,160,400,171.14
+   • Median: 125,353,000.00
+   • Std: 559,104,759,658.79
+   • Zero values: 3
+
+📊 Research And Development:
+   • Non-null: 4,646
+   • Min: -3,000.00
+   • Max: 1,447,706,000,000.00
+   • Mean: 3,411,750,699.10
+   • Median: 49,007,500.00
+   • Std: 49,725,014,138.76
+   • Zero values: 30
+
+📊 Operating Income:
+   • Non-null: 10,529
+   • Min: -32,639,905,000,000.00
+   • Max: 61,222,865,000,000.00
+   • Mean: 36,599,506,420.50
+   • Median: 68,708,000.00
+   • Std: 1,282,322,488,895.03
+   • Zero values: 0
+
+📊 Operating Expense:
+   • Non-null: 10,755
+   • Min: -879,000,000.00
+   • Max: 59,200,000,000,000.00
+   • Mean: 44,124,725,965.73
+   • Median: 236,813,000.00
+   • Std: 1,190,100,424,610.74
+   • Zero values: 0
+
+📊 Interest Expense Non Operating:
+   • Non-null: 9,252
+   • Min: -34,500,000.00
+   • Max: 9,842,686,000,000.00
+   • Mean: 8,453,553,401.91
+   • Median: 28,916,000.00
+   • Std: 207,455,434,400.78
+   • Zero values: 209
+
+📊 Operating Revenue:
+   • Non-null: 12,521
+   • Min: -21,643,000,000.00
+   • Max: 159,611,078,000,000.00
+   • Mean: 223,460,104,315.32
+   • Median: 745,711,000.00
+   • Std: 4,181,263,502,963.83
+   • Zero values: 606
+
+📊 S:
+   • Non-null: 12,521
+   • Min: -21,643,000,000.00
+   • Max: 159,611,078,000,000.00
+   • Mean: 225,501,319,322.40
+   • Median: 749,381,000.00
+   • Std: 4,253,946,888,182.03
+   • Zero values: 599
+
+📊 Cost Of Revenue:
+   • Non-null: 9,673
+   • Min: -1,146,000.00
+   • Max: 100,903,594,000,000.00
+   • Mean: 156,915,358,558.64
+   • Median: 610,500,000.00
+   • Std: 3,039,869,423,870.21
+   • Zero values: 105
+
+📊 Gross Profit:
+   • Non-null: 9,679
+   • Min: -30,357,570,000,000.00
+   • Max: 103,682,000,000,000.00
+   • Mean: 88,773,913,208.99
+   • Median: 425,200,000.00
+   • Std: 2,416,965,825,764.02
+   • Zero values: 69
+
+📊 Total Debt:
+   • Non-null: 12,177
+   • Min: 0.00
+   • Max: 140,415,569,000,000.00
+   • Mean: 262,709,741,290.73
+   • Median: 472,383,000.00
+   • Std: 4,559,234,512,085.26
+   • Zero values: 75
+
+📊 Net Debt:
+   • Non-null: 7,842
+   • Min: 1,897.00
+   • Max: 117,370,585,000,000.00
+   • Mean: 251,095,023,828.75
+   • Median: 889,262,000.00
+   • Std: 4,105,595,080,490.34
+   • Zero values: 0
+
+📊 Tangible Book Value:
+   • Non-null: 12,521
+   • Min: -2,706,258,000,000.00
+   • Max: 124,242,000,000,000.00
+   • Mean: 165,720,837,024.94
+   • Median: 203,357,646.00
+   • Std: 3,005,100,830,413.50
+   • Zero values: 0
+
+📊 Invested Capital:
+   • Non-null: 12,422
+   • Min: -2,465,300,000.00
+   • Max: 194,797,000,000,000.00
+   • Mean: 448,768,049,574.29
+   • Median: 1,212,950,000.00
+   • Std: 7,322,356,331,370.25
+   • Zero values: 0
+
+📊 Working Capital:
+   • Non-null: 10,529
+   • Min: -34,713,584,000,000.00
+   • Max: 26,148,489,000,000.00
+   • Mean: 5,213,253,126.35
+   • Median: 133,910,000.00
+   • Std: 857,250,537,768.62
+   • Zero values: 0
+
+📊 Net Tangible Assets:
+   • Non-null: 12,521
+   • Min: -2,706,258,000,000.00
+   • Max: 124,242,000,000,000.00
+   • Mean: 165,839,226,048.35
+   • Median: 200,384,000.00
+   • Std: 3,006,233,857,588.07
+   • Zero values: 34
+
+📊 Common Stock Equity:
+   • Non-null: 12,521
+   • Min: -17,233,000,000.00
+   • Max: 141,888,000,000,000.00
+   • Mean: 203,168,242,507.44
+   • Median: 639,421,000.00
+   • Std: 3,471,391,484,251.16
+   • Zero values: 0
+
+📊 Total Capitalization:
+   • Non-null: 12,398
+   • Min: -2,581,600,000.00
+   • Max: 193,849,628,000,000.00
+   • Mean: 418,701,163,251.71
+   • Median: 1,179,856,500.00
+   • Std: 6,955,948,030,742.21
+   • Zero values: 0
+
+📊 Total Equity Gross Minority Interest:
+   • Non-null: 12,521
+   • Min: -17,228,000,000.00
+   • Max: 162,146,000,000,000.00
+   • Mean: 229,502,794,460.63
+   • Median: 675,958,000.00
+   • Std: 4,017,816,445,072.05
+   • Zero values: 0
+
+📊 Stockholders Equity:
+   • Non-null: 12,521
+   • Min: -17,233,000,000.00
+   • Max: 141,888,000,000,000.00
+   • Mean: 203,286,631,530.84
+   • Median: 620,062,000.00
+   • Std: 3,472,497,666,039.10
+   • Zero values: 142
+
+📊 Gains Losses Not Affecting Retained Earnings:
+   • Non-null: 10,078
+   • Min: -1,910,750,000,000.00
+   • Max: 36,068,616,000,000.00
+   • Mean: 28,327,621,506.32
+   • Median: -5,527,000.00
+   • Std: 750,220,497,735.69
+   • Zero values: 258
+
+📊 Retained Earnings:
+   • Non-null: 12,281
+   • Min: -647,208,000,000.00
+   • Max: 134,199,000,000,000.00
+   • Mean: 135,063,809,113.99
+   • Median: 69,272,000.00
+   • Std: 2,760,912,787,998.37
+   • Zero values: 21
+
+📊 Capital Stock:
+   • Non-null: 12,369
+   • Min: 0.00
+   • Max: 25,040,067,000,000.00
+   • Mean: 19,400,465,750.86
+   • Median: 900,000.00
+   • Std: 476,951,958,180.80
+   • Zero values: 547
+
+📊 Ordinary Shares Number:
+   • Non-null: 12,515
+   • Min: 0.00
+   • Max: 188,446,126,794.00
+   • Mean: 555,620,811.03
+   • Median: 56,610,404.00
+   • Std: 4,999,332,779.26
+   • Zero values: 2
+
+📊 Share Issued:
+   • Non-null: 12,515
+   • Min: 4.00
+   • Max: 188,446,126,794.00
+   • Mean: 580,178,174.35
+   • Median: 62,283,630.00
+   • Std: 5,009,718,358.52
+   • Zero values: 0
+
+📊 Total Liabilities Net Minority Interest:
+   • Non-null: 12,521
+   • Min: 0.00
+   • Max: 698,030,351,000,000.00
+   • Mean: 1,119,332,587,624.17
+   • Median: 1,300,243,000.00
+   • Std: 20,301,543,755,381.48
+   • Zero values: 3
+
+📊 Total Non Current Liabilities Net Minority Interest:
+   • Non-null: 10,529
+   • Min: -1.00
+   • Max: 152,693,246,000,000.00
+   • Mean: 167,812,397,142.68
+   • Median: 478,524,000.00
+   • Std: 3,994,213,716,406.10
+   • Zero values: 219
+
+📊 Other Non Current Liabilities:
+   • Non-null: 7,710
+   • Min: -26,135,000.00
+   • Max: 89,196,459,000,000.00
+   • Mean: 37,638,657,608.46
+   • Median: 33,703,500.00
+   • Std: 1,588,719,957,008.92
+   • Zero values: 0
+
+📊 Long Term Debt And Capital Lease Obligation:
+   • Non-null: 11,977
+   • Min: 0.00
+   • Max: 140,415,569,000,000.00
+   • Mean: 231,182,263,347.86
+   • Median: 426,079,000.00
+   • Std: 4,245,093,883,591.92
+   • Zero values: 117
+
+📊 Long Term Debt:
+   • Non-null: 9,403
+   • Min: -1,690,000.00
+   • Max: 140,415,569,000,000.00
+   • Mean: 282,787,694,568.77
+   • Median: 787,905,000.00
+   • Std: 4,700,184,407,383.99
+   • Zero values: 2
+
+📊 Current Liabilities:
+   • Non-null: 10,529
+   • Min: 0.00
+   • Max: 76,723,000,000,000.00
+   • Mean: 101,810,967,070.06
+   • Median: 254,995,000.00
+   • Std: 2,066,692,322,542.27
+   • Zero values: 2
+
+📊 Other Current Liabilities:
+   • Non-null: 5,703
+   • Min: -64,011,000.00
+   • Max: 28,635,740,000,000.00
+   • Mean: 20,099,457,722.07
+   • Median: 20,123,000.00
+   • Std: 553,616,927,971.00
+   • Zero values: 0
+
+📊 Current Deferred Liabilities:
+   • Non-null: 6,632
+   • Min: 0.00
+   • Max: 10,610,000,000,000.00
+   • Mean: 12,927,998,015.73
+   • Median: 26,507,500.00
+   • Std: 278,620,571,104.38
+   • Zero values: 255
+
+📊 Current Deferred Revenue:
+   • Non-null: 6,468
+   • Min: 0.00
+   • Max: 10,610,000,000,000.00
+   • Mean: 9,151,958,289.30
+   • Median: 26,885,500.00
+   • Std: 247,951,160,092.82
+   • Zero values: 235
+
+📊 Current Debt And Capital Lease Obligation:
+   • Non-null: 10,298
+   • Min: -3,595,000.00
+   • Max: 32,838,000,000,000.00
+   • Mean: 43,362,281,870.94
+   • Median: 29,183,500.00
+   • Std: 783,113,400,181.81
+   • Zero values: 158
+
+📊 Current Debt:
+   • Non-null: 7,204
+   • Min: -3,595,000.00
+   • Max: 27,391,000,000,000.00
+   • Mean: 53,646,486,958.24
+   • Median: 48,678,000.00
+   • Std: 787,386,226,687.02
+   • Zero values: 171
+
+📊 Other Current Borrowings:
+   • Non-null: 5,617
+   • Min: -755,000.00
+   • Max: 19,387,697,000,000.00
+   • Mean: 45,561,753,926.28
+   • Median: 32,610,000.00
+   • Std: 584,718,595,461.92
+   • Zero values: 126
+
+📊 Payables And Accrued Expenses:
+   • Non-null: 11,638
+   • Min: 0.00
+   • Max: 39,737,000,000,000.00
+   • Mean: 62,015,747,475.61
+   • Median: 119,615,000.00
+   • Std: 1,066,585,887,016.61
+   • Zero values: 15
+
+📊 Accounts Payable:
+   • Non-null: 11,262
+   • Min: 0.00
+   • Max: 18,917,257,000,000.00
+   • Mean: 29,939,179,424.06
+   • Median: 50,889,500.00
+   • Std: 552,800,612,719.13
+   • Zero values: 22
+
+📊 Total_Assets:
+   • Non-null: 12,521
+   • Min: 135,000.00
+   • Max: 757,845,532,000,000.00
+   • Mean: 1,348,835,382,084.79
+   • Median: 2,229,571,000.00
+   • Std: 22,946,979,076,304.54
+   • Zero values: 0
+
+📊 Total Non Current Assets:
+   • Non-null: 10,530
+   • Min: 0.00
+   • Max: 237,582,351,000,000.00
+   • Mean: 340,759,458,232.51
+   • Median: 864,164,500.00
+   • Std: 7,481,059,940,512.94
+   • Zero values: 27
+
+📊 Other Non Current Assets:
+   • Non-null: 9,158
+   • Min: -801,000,000.00
+   • Max: 3,079,740,000,000.00
+   • Mean: 2,933,759,080.85
+   • Median: 25,380,000.00
+   • Std: 60,444,030,319.23
+   • Zero values: 0
+
+📊 Non Current Deferred Assets:
+   • Non-null: 5,539
+   • Min: 0.00
+   • Max: 13,436,624,000,000.00
+   • Mean: 25,527,715,486.86
+   • Median: 31,199,000.00
+   • Std: 468,481,106,524.04
+   • Zero values: 345
+
+📊 Investments And Advances:
+   • Non-null: 6,649
+   • Min: 0.00
+   • Max: 210,741,881,000,000.00
+   • Mean: 456,885,525,108.95
+   • Median: 217,145,000.00
+   • Std: 7,392,816,539,738.77
+   • Zero values: 333
+
+📊 Net PPE:
+   • Non-null: 11,810
+   • Min: 0.00
+   • Max: 200,446,000,000,000.00
+   • Mean: 226,307,644,433.29
+   • Median: 187,764,500.00
+   • Std: 5,548,680,227,215.85
+   • Zero values: 57
+
+📊 Accumulated Depreciation:
+   • Non-null: 10,886
+   • Min: -208,153,000,000,000.00
+   • Max: 0.00
+   • Mean: -247,400,610,403.17
+   • Median: -170,859,500.00
+   • Std: 5,345,497,082,433.13
+   • Zero values: 19
+
+📊 Gross PPE:
+   • Non-null: 11,492
+   • Min: 0.00
+   • Max: 408,599,000,000,000.00
+   • Mean: 466,442,415,835.53
+   • Median: 348,717,500.00
+   • Std: 10,757,543,571,373.69
+   • Zero values: 33
+
+📊 Leases:
+   • Non-null: 5,376
+   • Min: 0.00
+   • Max: 1,795,000,000,000.00
+   • Mean: 4,516,206,616.53
+   • Median: 13,631,500.00
+   • Std: 67,601,637,228.84
+   • Zero values: 70
+
+📊 Other Properties:
+   • Non-null: 9,776
+   • Min: -123,502,000.00
+   • Max: 378,759,000,000,000.00
+   • Mean: 245,515,875,002.12
+   • Median: 63,815,500.00
+   • Std: 7,701,305,369,558.90
+   • Zero values: 0
+
+📊 Machinery Furniture Equipment:
+   • Non-null: 9,673
+   • Min: 0.00
+   • Max: 127,032,789,000,000.00
+   • Mean: 165,213,039,982.52
+   • Median: 93,510,000.00
+   • Std: 3,276,111,648,460.00
+   • Zero values: 26
+
+📊 Land And Improvements:
+   • Non-null: 5,862
+   • Min: 0.00
+   • Max: 15,567,007,000,000.00
+   • Mean: 25,956,303,610.92
+   • Median: 28,250,000.00
+   • Std: 440,826,038,368.53
+   • Zero values: 87
+
+📊 Properties:
+   • Non-null: 8,132
+   • Min: 0.00
+   • Max: 670,083,000,000.00
+   • Mean: 1,268,311,001.94
+   • Median: 0.00
+   • Std: 20,089,000,580.90
+   • Zero values: 7,499
+
+📊 Current Assets:
+   • Non-null: 10,530
+   • Min: 18,966.00
+   • Max: 77,276,845,000,000.00
+   • Mean: 107,014,066,973.31
+   • Median: 507,809,000.00
+   • Std: 2,109,033,473,265.45
+   • Zero values: 0
+
+📊 Other Current Assets:
+   • Non-null: 8,480
+   • Min: -310,000,000.00
+   • Max: 2,112,553,000,000.00
+   • Mean: 3,062,110,692.18
+   • Median: 18,901,000.00
+   • Std: 57,797,652,122.60
+   • Zero values: 0
+
+📊 Inventory:
+   • Non-null: 7,086
+   • Min: 0.00
+   • Max: 16,133,403,000,000.00
+   • Mean: 27,803,153,656.02
+   • Median: 129,434,000.00
+   • Std: 502,962,711,991.34
+   • Zero values: 94
+
+📊 Accounts Receivable:
+   • Non-null: 10,944
+   • Min: 0.00
+   • Max: 17,048,595,000,000.00
+   • Mean: 29,948,474,526.27
+   • Median: 107,386,000.00
+   • Std: 517,333,669,368.41
+   • Zero values: 134
+
+📊 Cash Cash Equivalents And Short Term Investments:
+   • Non-null: 10,858
+   • Min: 0.00
+   • Max: 38,740,000,000,000.00
+   • Mean: 38,210,942,190.33
+   • Median: 160,566,500.00
+   • Std: 826,177,050,399.35
+   • Zero values: 12
+
+📊 Other Short Term Investments:
+   • Non-null: 5,767
+   • Min: 0.00
+   • Max: 93,895,912,000,000.00
+   • Mean: 157,423,037,578.39
+   • Median: 140,811,000.00
+   • Std: 3,230,620,964,530.51
+   • Zero values: 574
+
+📊 Cash And Cash Equivalents:
+   • Non-null: 12,502
+   • Min: 0.00
+   • Max: 113,630,172,000,000.00
+   • Mean: 131,174,787,716.85
+   • Median: 132,958,500.00
+   • Std: 2,638,346,434,104.68
+   • Zero values: 19
+
+📊 Free Cash Flow:
+   • Non-null: 12,525
+   • Min: -35,904,886,000,000.00
+   • Max: 35,585,000,000,000.00
+   • Mean: 20,005,900,123.11
+   • Median: 39,231,000.00
+   • Std: 780,475,119,698.44
+   • Zero values: 1
+
+📊 Repayment Of Debt:
+   • Non-null: 10,997
+   • Min: -117,762,833,000,000.00
+   • Max: 0.00
+   • Mean: -106,098,073,905.61
+   • Median: -112,257,000.00
+   • Std: 2,366,667,002,278.42
+   • Zero values: 1,172
+
+📊 Issuance Of Debt:
+   • Non-null: 10,146
+   • Min: 0.00
+   • Max: 129,088,621,000,000.00
+   • Mean: 116,600,483,610.98
+   • Median: 122,523,000.00
+   • Std: 2,586,737,711,884.72
+   • Zero values: 2,495
+
+📊 Issuance Of Capital Stock:
+   • Non-null: 6,294
+   • Min: -889,000,000.00
+   • Max: 18,463,000,000,000.00
+   • Mean: 3,923,714,074.04
+   • Median: 4,998,000.00
+   • Std: 236,339,260,842.03
+   • Zero values: 1,974
+
+📊 Repurchase Of Capital Stock:
+   • Non-null: 8,466
+   • Min: -820,000,000,000.00
+   • Max: 0.00
+   • Mean: -1,329,810,473.72
+   • Median: -15,324,500.00
+   • Std: 17,798,638,311.28
+   • Zero values: 1,910
+
+📊 Capital Expenditure:
+   • Non-null: 11,381
+   • Min: -38,269,000,000,000.00
+   • Max: -195.00
+   • Mean: -35,192,146,372.89
+   • Median: -34,981,000.00
+   • Std: 814,724,159,235.70
+   • Zero values: 0
+
+📊 End Cash Position:
+   • Non-null: 12,520
+   • Min: -31,551,000,000.00
+   • Max: 113,630,172,000,000.00
+   • Mean: 127,140,751,081.21
+   • Median: 148,213,000.00
+   • Std: 2,540,530,987,217.19
+   • Zero values: 28
+
+📊 Beginning Cash Position:
+   • Non-null: 12,524
+   • Min: -11,032,000.00
+   • Max: 113,630,172,000,000.00
+   • Mean: 122,042,184,518.68
+   • Median: 149,682,500.00
+   • Std: 2,451,439,186,820.97
+   • Zero values: 22
+
+📊 Changes In Cash:
+   • Non-null: 12,511
+   • Min: -21,805,291,000,000.00
+   • Max: 17,664,000,000,000.00
+   • Mean: 5,226,131,228.32
+   • Median: -195,000.00
+   • Std: 377,759,712,250.91
+   • Zero values: 11
+
+📊 Financing Cash Flow:
+   • Non-null: 12,508
+   • Min: -40,965,000,000,000.00
+   • Max: 38,997,899,000,000.00
+   • Mean: -8,219,601,786.63
+   • Median: -5,244,000.00
+   • Std: 740,869,536,141.20
+   • Zero values: 93
+
+📊 Investing Cash Flow:
+   • Non-null: 12,289
+   • Min: -39,122,000,000,000.00
+   • Max: 6,605,667,000,000.00
+   • Mean: -39,286,625,048.13
+   • Median: -65,989,000.00
+   • Std: 862,946,206,647.63
+   • Zero values: 112
+
+📊 CFO:
+   • Non-null: 12,486
+   • Min: -23,477,500,000,000.00
+   • Max: 45,127,516,000,000.00
+   • Mean: 30,703,788,917.92
+   • Median: 93,774,500.00
+   • Std: 738,550,799,451.31
+   • Zero values: 1
+
+📊 beta:
+   • Non-null: 12,373
+   • Min: -3,584.22
+   • Max: 557.37
+   • Mean: 0.64
+   • Median: 0.99
+   • Std: 46.67
+   • Zero values: 0
+
+📊 lastPrice:
+   • Non-null: 12,539
+   • Min: 0.01
+   • Max: 741,718.75
+   • Mean: 308.63
+   • Median: 23.45
+   • Std: 13,246.91
+   • Zero values: 0
+
+📊 lastVolume:
+   • Non-null: 12,539
+   • Min: 0.00
+   • Max: 102,583,310.00
+   • Mean: 712,983.46
+   • Median: 86,380.00
+   • Std: 3,524,975.84
+   • Zero values: 60
+
+📊 price52WeekHigh:
+   • Non-null: 12,539
+   • Min: 0.01
+   • Max: 760,837.00
+   • Mean: 318.97
+   • Median: 25.20
+   • Std: 13,588.47
+   • Zero values: 0
+
+📊 price52WeekLow:
+   • Non-null: 12,539
+   • Min: 0.00
+   • Max: 722,838.00
+   • Mean: 298.06
+   • Median: 21.61
+   • Std: 12,909.71
+   • Zero values: 0
+
+📊 trailingPE:
+   • Non-null: 8,142
+   • Min: 0.00
+   • Max: 6,159.00
+   • Mean: 41.70
+   • Median: 19.50
+   • Std: 192.19
+   • Zero values: 0
+
+📊 forwardPE:
+   • Non-null: 11,456
+   • Min: -2,666.50
+   • Max: 4,021.50
+   • Mean: 15.85
+   • Median: 12.24
+   • Std: 129.77
+   • Zero values: 0
+
+📊 priceToSalesTrailing12Months:
+   • Non-null: 11,890
+   • Min: -4,471.26
+   • Max: 17,099.84
+   • Mean: 27.02
+   • Median: 2.14
+   • Std: 438.35
+   • Zero values: 0
+
+📊 priceToBook:
+   • Non-null: 12,505
+   • Min: -2,117.88
+   • Max: 898.00
+   • Mean: 2.76
+   • Median: 1.59
+   • Std: 47.78
+   • Zero values: 0
+
+📊 dividendYield:
+   • Non-null: 6,342
+   • Min: 0.01
+   • Max: 30.53
+   • Mean: 3.68
+   • Median: 2.75
+   • Std: 3.62
+   • Zero values: 0
+
+📊 dividendRate:
+   • Non-null: 6,342
+   • Min: 0.01
+   • Max: 38.40
+   • Mean: 1.71
+   • Median: 1.13
+   • Std: 2.25
+   • Zero values: 0
+
+📊 dividendsLast12Months:
+   • Non-null: 12,550
+   • Min: 0.00
+   • Max: 349,725,588,900,000.00
+   • Mean: 111,466,323,830.20
+   • Median: 0.23
+   • Std: 6,242,860,418,863.29
+   • Zero values: 4,841
+
+📊 lastDividendAmount:
+   • Non-null: 12,550
+   • Min: 0.00
+   • Max: 113,399,996,000,000.00
+   • Mean: 36,143,425,693.98
+   • Median: 0.10
+   • Std: 2,024,273,799,213.60
+   • Zero values: 4,841
+
+📊 payoutRatio:
+   • Non-null: 12,437
+   • Min: 0.00
+   • Max: 330.58
+   • Mean: 0.88
+   • Median: 0.00
+   • Std: 7.47
+   • Zero values: 6,281
+
+📊 fiveYearAvgDividendYield:
+   • Non-null: 6,366
+   • Min: 0.02
+   • Max: 58.36
+   • Mean: 3.66
+   • Median: 2.82
+   • Std: 3.42
+   • Zero values: 0
+
+📊 returnOnAssets:
+   • Non-null: 12,437
+   • Min: -3.31
+   • Max: 1.09
+   • Mean: -0.03
+   • Median: 0.02
+   • Std: 0.22
+   • Zero values: 0
+
+📊 returnOnEquity:
+   • Non-null: 11,726
+   • Min: -187.30
+   • Max: 136.32
+   • Mean: -0.29
+   • Median: 0.07
+   • Std: 5.46
+   • Zero values: 0
+
+📊 debtToEquity:
+   • Non-null: 10,112
+   • Min: 0.00
+   • Max: 16,363.07
+   • Mean: 150.41
+   • Median: 59.27
+   • Std: 573.05
+   • Zero values: 0
+
+📊 currentRatio:
+   • Non-null: 11,274
+   • Min: 0.02
+   • Max: 56,383.00
+   • Mean: 23.21
+   • Median: 1.75
+   • Std: 1,061.85
+   • Zero values: 0
+
+📊 quickRatio:
+   • Non-null: 11,274
+   • Min: 0.00
+   • Max: 217.00
+   • Mean: 2.52
+   • Median: 1.15
+   • Std: 7.14
+   • Zero values: 4
+
+📊 profitMargins:
+   • Non-null: 12,539
+   • Min: -2.96
+   • Max: 143.10
+   • Mean: 0.10
+   • Median: 0.05
+   • Std: 2.97
+   • Zero values: 1,183
+
+📊 earningsQuarterlyGrowth:
+   • Non-null: 7,308
+   • Min: -1.00
+   • Max: 6,083.82
+   • Mean: 4.42
+   • Median: 0.09
+   • Std: 142.50
+   • Zero values: 8
+
+📊 numberOfAnalystOpinions:
+   • Non-null: 10,573
+   • Min: 1.00
+   • Max: 61.00
+   • Mean: 8.34
+   • Median: 6.00
+   • Std: 7.73
+   • Zero values: 0
+
+📊 targetMeanPrice:
+   • Non-null: 10,573
+   • Min: 0.68
+   • Max: 770,936.75
+   • Mean: 380.79
+   • Median: 34.00
+   • Std: 14,993.58
+   • Zero values: 0
+
+📊 targetHighPrice:
+   • Non-null: 10,573
+   • Min: 0.80
+   • Max: 895,247.00
+   • Mean: 443.15
+   • Median: 41.00
+   • Std: 17,411.11
+   • Zero values: 0
+
+📊 targetLowPrice:
+   • Non-null: 10,573
+   • Min: 0.09
+   • Max: 718,000.00
+   • Mean: 343.95
+   • Median: 29.00
+   • Std: 13,963.84
+   • Zero values: 0
+
+📊 52WeekChange:
+   • Non-null: 12,539
+   • Min: -1.00
+   • Max: 31.43
+   • Mean: 0.17
+   • Median: 0.02
+   • Std: 1.08
+   • Zero values: 20
+
+📊 SandP52WeekChange:
+   • Non-null: 12,539
+   • Min: 0.16
+   • Max: 0.16
+   • Mean: 0.16
+   • Median: 0.16
+   • Std: 0.00
+   • Zero values: 0
+
+📊 totalSplits:
+   • Non-null: 12,550
+   • Min: 0.00
+   • Max: 33.00
+   • Mean: 1.78
+   • Median: 1.00
+   • Std: 2.65
+   • Zero values: 5,241
+
+📊 averageVolume30Days:
+   • Non-null: 12,539
+   • Min: 0.00
+   • Max: 187,197,385.45
+   • Mean: 2,259,681.61
+   • Median: 575,179.23
+   • Std: 7,189,232.17
+   • Zero values: 4
+
+📊 enterpriseToRevenue:
+   • Non-null: 11,876
+   • Min: -4,311.90
+   • Max: 30,118.77
+   • Mean: 37.99
+   • Median: 2.56
+   • Std: 661.44
+   • Zero values: 0
+
+📊 enterpriseToEbitda:
+   • Non-null: 10,570
+   • Min: -43,991.88
+   • Max: 23,287.97
+   • Mean: -0.48
+   • Median: 9.80
+   • Std: 976.64
+   • Zero values: 0
+
+📊 bookValue:
+   • Non-null: 12,519
+   • Min: -1,083.74
+   • Max: 722,904.80
+   • Mean: 769.86
+   • Median: 13.02
+   • Std: 17,943.65
+   • Zero values: 0
+
+📊 fullTimeEmployees:
+   • Non-null: 11,710
+   • Min: 1.00
+   • Max: 1,768,642.00
+   • Mean: 15,129.11
+   • Median: 1,692.00
+   • Std: 59,733.81
+   • Zero values: 0
+
+📊 PPE:
+   • Non-null: 11,810
+   • Min: 0.00
+   • Max: 200,446,000,000,000.00
+   • Mean: 226,307,644,433.29
+   • Median: 187,764,500.00
+   • Std: 5,548,680,227,215.85
+   • Zero values: 57
+
+📊 VaR_95:
+   • Non-null: 12,532
+   • Min: 0.00
+   • Max: 0.19
+   • Mean: 0.04
+   • Median: 0.04
+   • Std: 0.02
+   • Zero values: 4
+
+📊 log_total_accruals:
+   • Non-null: 12,481
+   • Min: -23.03
+   • Max: 31.07
+   • Mean: 18.18
+   • Median: 18.19
+   • Std: 2.57
+   • Zero values: 0
+
+📊 TA_scaled:
+   • Non-null: 9,156
+   • Min: -28.36
+   • Max: 9.03
+   • Mean: -0.06
+   • Median: -0.04
+   • Std: 0.38
+   • Zero values: 0
+
+📊 REV_AR_scaled:
+   • Non-null: 7,971
+   • Min: -3.58
+   • Max: 7.83
+   • Mean: 0.04
+   • Median: 0.01
+   • Std: 0.25
+   • Zero values: 2
+
+📊 PPE_scaled:
+   • Non-null: 8,656
+   • Min: 0.00
+   • Max: 8.35
+   • Mean: 0.23
+   • Median: 0.12
+   • Std: 0.30
+   • Zero values: 38
+
+📊 ROA_calc:
+   • Non-null: 12,437
+   • Min: -3.31
+   • Max: 1.09
+   • Mean: -0.03
+   • Median: 0.02
+   • Std: 0.22
+   • Zero values: 0
+
+📊 DA:
+   • Non-null: 7,064
+   • Min: -7.45
+   • Max: 8.40
+   • Mean: -0.00
+   • Median: 0.00
+   • Std: 0.21
+   • Zero values: 0
+
+📊 Total_Assets_lag:
+   • Non-null: 9,188
+   • Min: 135,000.00
+   • Max: 715,725,416,000,000.00
+   • Mean: 1,308,256,668,053.49
+   • Median: 2,255,175,399.00
+   • Std: 22,436,911,407,961.96
+   • Zero values: 0
+
+📊 Operating_Revenue_lag:
+   • Non-null: 9,189
+   • Min: -21,643,000,000.00
+   • Max: 159,611,078,000,000.00
+   • Mean: 220,549,675,235.38
+   • Median: 741,048,000.00
+   • Std: 4,181,548,665,456.34
+   • Zero values: 438
+
+📊 delta_Operating_Revenue:
+   • Non-null: 9,189
+   • Min: -16,421,476,000,000.00
+   • Max: 67,729,874,000,000.00
+   • Mean: 15,276,978,738.63
+   • Median: 14,953,000.00
+   • Std: 801,734,107,710.85
+   • Zero values: 380
+
+📊 delta_Operating_Revenue_lag:
+   • Non-null: 9,188
+   • Min: -16,421,476,000,000.00
+   • Max: 67,729,874,000,000.00
+   • Mean: 15,278,631,011.02
+   • Median: 14,914,500.00
+   • Std: 801,777,725,040.65
+   • Zero values: 380
+
+📊 Operating Revenue_deflated:
+   • Non-null: 9,185
+   • Min: -0.43
+   • Max: 22.89
+   • Mean: 0.63
+   • Median: 0.45
+   • Std: 0.82
+   • Zero values: 432
+
+📊 Cost Of Revenue_deflated:
+   • Non-null: 7,084
+   • Min: -0.02
+   • Max: 10.96
+   • Mean: 0.50
+   • Median: 0.33
+   • Std: 0.63
+   • Zero values: 62
+
+📊 Operating Expense_deflated:
+   • Non-null: 7,868
+   • Min: -0.10
+   • Max: 26.49
+   • Mean: 0.30
+   • Median: 0.19
+   • Std: 0.52
+   • Zero values: 0
+
+📊 delta_Operating_Revenue_deflated:
+   • Non-null: 9,185
+   • Min: -20.41
+   • Max: 9.80
+   • Mean: 0.04
+   • Median: 0.01
+   • Std: 0.36
+   • Zero values: 380
+
+📊 delta_Operating_Revenue_lag_deflated:
+   • Non-null: 5,869
+   • Min: -4.88
+   • Max: 5.30
+   • Mean: 0.03
+   • Median: 0.01
+   • Std: 0.25
+   • Zero values: 234
+
+📊 inv_Total_Assets_lag:
+   • Non-null: 9,188
+   • Min: 0.00
+   • Max: 0.00
+   • Mean: 0.00
+   • Median: 0.00
+   • Std: 0.00
+   • Zero values: 0
+
+📊 Ab_Prod:
+   • Non-null: 4,504
+   • Min: -3.83
+   • Max: 2.96
+   • Mean: 0.00
+   • Median: 0.01
+   • Std: 0.25
+   • Zero values: 0
+
+📊 Ab_Exp:
+   • Non-null: 4,504
+   • Min: -1.34
+   • Max: 7.11
+   • Mean: -0.00
+   • Median: -0.03
+   • Std: 0.26
+   • Zero values: 0
+
+📊 REM:
+   • Non-null: 4,504
+   • Min: -7.08
+   • Max: 3.07
+   • Mean: 0.00
+   • Median: 0.03
+   • Std: 0.41
+   • Zero values: 0
+
+4. CATEGORICAL DATA ANALYSIS
+--------------------------------------------------
+Categorical columns found: 24
+
+📝 Ticker:
+   • Non-null: 12,550
+   • Unique values: 3333
+   • Top 5 values:
+      - 'TRN': 4 (0.0%)
+      - 'A': 4 (0.0%)
+      - 'AA': 4 (0.0%)
+      - 'TRMK': 4 (0.0%)
+      - 'TPL': 4 (0.0%)
+
+📝 Name:
+   • Non-null: 12,538
+   • Unique values: 3267
+   • Top 5 values:
+      - 'AGNC Investment Corp.': 16 (0.1%)
+      - 'Sotherly Hotels Inc.': 15 (0.1%)
+      - 'Fifth Third Bancorp': 15 (0.1%)
+      - 'Adamas Trust, Inc.': 12 (0.1%)
+      - 'Empire State Realty OP, L.P.': 12 (0.1%)
+
+📝 Sector:
+   • Non-null: 12,539
+   • Unique values: 11
+   • Top 5 values:
+      - 'Healthcare': 2,260 (18.0%)
+      - 'Financial Services': 2,239 (17.9%)
+      - 'Industrials': 1,603 (12.8%)
+      - 'Technology': 1,547 (12.3%)
+      - 'Consumer Cyclical': 1,280 (10.2%)
+
+📝 Industry:
+   • Non-null: 12,539
+   • Unique values: 143
+   • Top 5 values:
+      - 'Biotechnology': 1,147 (9.1%)
+      - 'Banks - Regional': 1,110 (8.9%)
+      - 'Software - Application': 361 (2.9%)
+      - 'Asset Management': 332 (2.6%)
+      - 'Medical Devices': 317 (2.5%)
+
+📝 Country:
+   • Non-null: 12,539
+   • Unique values: 48
+   • Top 5 values:
+      - 'United States': 10,162 (81.0%)
+      - 'Canada': 515 (4.1%)
+      - 'China': 302 (2.4%)
+      - 'Israel': 213 (1.7%)
+      - 'United Kingdom': 169 (1.3%)
+
+📝 Description:
+   • Non-null: 12,512
+   • Unique values: 3261
+   • Top 5 values:
+      - 'AGNC Investment Corp. provides private capital to ': 16 (0.1%)
+      - 'Sotherly Hotels Inc. is a self-managed and self-ad': 15 (0.1%)
+      - 'Adamas Trust, Inc. acquires, invests in, finances,': 12 (0.1%)
+      - 'Empire State Realty OP, L.P. operates as a subsidi': 12 (0.1%)
+      - 'Liberty Global Ltd., together with its subsidiarie': 11 (0.1%)
+
+📝 Website:
+   • Non-null: 12,471
+   • Unique values: 3251
+   • Top 5 values:
+      - 'https://agnc.com': 16 (0.1%)
+      - 'https://www.53.com': 15 (0.1%)
+      - 'https://www.sotherlyhotels.com': 15 (0.1%)
+      - 'https://www.adamasreit.com': 12 (0.1%)
+      - 'https://www.libertyglobal.com': 11 (0.1%)
+
+📝 Address:
+   • Non-null: 12,535
+   • Unique values: 3110
+   • Top 5 values:
+      - '7373 Wisconsin Avenue': 24 (0.2%)
+      - 'Clarendon House': 22 (0.2%)
+      - '12300 Liberty Boulevard': 20 (0.2%)
+      - 'Two Newton Place': 20 (0.2%)
+      - '1521 Westbranch Drive': 19 (0.2%)
+
+📝 City:
+   • Non-null: 12,535
+   • Unique values: 1067
+   • Top 5 values:
+      - 'New York': 634 (5.1%)
+      - 'Houston': 348 (2.8%)
+      - 'Dallas': 208 (1.7%)
+      - 'Chicago': 191 (1.5%)
+      - 'San Diego': 185 (1.5%)
+
+📝 State:
+   • Non-null: 10,834
+   • Unique values: 67
+   • Top 5 values:
+      - 'CA': 1,511 (13.9%)
+      - 'TX': 1,037 (9.6%)
+      - 'NY': 987 (9.1%)
+      - 'MA': 573 (5.3%)
+      - 'FL': 540 (5.0%)
+
+5. DATETIME ANALYSIS
+--------------------------------------------------
+Potential datetime columns found: 24
+
+📅 Zip:
+   • Valid dates: 527
+   • Date range: 1701-01-01 to 2210-01-01
+   • Unique dates: 66
+
+📅 lastDividendDate:
+   • Valid dates: 7,709
+   • Date range: 1973-04-09 to 2025-09-23
+   • Unique dates: 468
+
+📅 lastSplitDate:
+   • Valid dates: 7,309
+   • Date range: 1962-10-31 to 2025-09-23
+   • Unique dates: 1609
+
+📅 lastSplitRatio:
+   • Valid dates: 76
+   • Date range: 2025-10-03 to 2025-10-03
+   • Unique dates: 5
+
+📅 lastSplitFactor:
+   • Valid dates: 1,651
+   • Date range: 2025-10-03 to 2025-10-03
+   • Unique dates: 29
+
+📅 ipoDate_y:
+   • Valid dates: 12,511
+   • Date range: 1962-01-02 to 2024-02-27
+   • Unique dates: 2125
+
+6. DUPLICATE ANALYSIS
+--------------------------------------------------
+Duplicate rows: 0 (0.0%)
+Duplicates by key columns ['Ticker', 'Year', 'SP_500_ESG_Index']: 0 (0.0%)
+
+7. MEMORY USAGE ANALYSIS
+--------------------------------------------------
+Total memory usage: 62.11 MB
+
+8. FINAL SUMMARY REPORT
+--------------------------------------------------
+📈 OVERALL DATA QUALITY METRICS:
+   • Total rows: 12,550
+   • Total columns: 182
+   • Overall completeness: 85.0%
+   • Numerical columns: 158
+   • Categorical columns: 24
+   • Other columns: 0
+   • High completeness columns (>90%): 98
+   • Medium completeness columns (50-90%): 73
+   • Low completeness columns (<50%): 11
+
+📝 DATA ASSESSMENT:
+   ✅ EXCELLENT - High quality dataset
+   Overall completeness: 85.0%
+
+💡 RECOMMENDATIONS:
+   • Consider removing or imputing low-completeness columns
+   • Numerical data available for statistical analysis
+   • Categorical data available for grouping and segmentation
+   • Review duplicate rows before analysis
+   • Check for outliers in numerical columns
+
+============================================================
+REPORT GENERATED ON: 2025-10-03 16:49:49
+END OF UNIVERSAL DATA ANALYSIS REPORT

@@ -1,0 +1,15 @@
+======================================================================
+🔍 MULTICOLLINEARITY ANALYSIS (VIF)
+======================================================================
+VIF for Model 2 (ESG + VaR_95):
+           Variable       VIF
+0  SP_500_ESG_Index  1.023162
+1            VaR_95  1.023162
+
+📊 VIF INTERPRETATION:
+   SP_500_ESG_Index: VIF = 1.02 - ✅ LOW multicollinearity
+   VaR_95: VIF = 1.02 - ✅ LOW multicollinearity
+
+📈 CORRELATION BETWEEN EXPLANATORY VARIABLES:
+   ESG-VaR_95 correlation: -0.2142
+   ✅ Low correlation - multicollinearity not a problem

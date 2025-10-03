@@ -1,0 +1,221 @@
+============================================================
+  REGRESSION ANALYSIS FOR: REM
+============================================================
+Non-null observations for REM: 4504
+
+
+--- Model 1: REM ~ SP_500_ESG_Index ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                    REM   R-squared:                       0.003
+Model:                            OLS   Adj. R-squared:                  0.003
+Method:                 Least Squares   F-statistic:                     12.51
+Date:                Fri, 03 Oct 2025   Prob (F-statistic):           0.000408
+Time:                        12:07:24   Log-Likelihood:                -2420.9
+No. Observations:                4504   AIC:                             4846.
+Df Residuals:                    4502   BIC:                             4859.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+====================================================================================
+                       coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------
+Intercept           -0.0070      0.006     -1.078      0.281      -0.020       0.006
+SP_500_ESG_Index     0.0753      0.021      3.537      0.000       0.034       0.117
+==============================================================================
+Omnibus:                     3501.684   Durbin-Watson:                   1.327
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):           352599.611
+Skew:                          -3.021   Prob(JB):                         0.00
+Kurtosis:                      45.923   Cond. No.                         3.48
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+ESG coefficient: 0.075254 (p-value: 0.000408)
+STATISTICALLY SIGNIFICANT ESG EFFECT (p < 0.05)
+
+
+--- Model 2: REM ~ SP_500_ESG_Index + VaR_95 ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                    REM   R-squared:                       0.008
+Model:                            OLS   Adj. R-squared:                  0.007
+Method:                 Least Squares   F-statistic:                     17.45
+Date:                Fri, 03 Oct 2025   Prob (F-statistic):           2.83e-08
+Time:                        12:07:24   Log-Likelihood:                -2408.7
+No. Observations:                4500   AIC:                             4823.
+Df Residuals:                    4497   BIC:                             4843.
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+====================================================================================
+                       coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------
+Intercept            0.0505      0.014      3.667      0.000       0.024       0.078
+SP_500_ESG_Index     0.0507      0.022      2.318      0.020       0.008       0.094
+VaR_95              -1.3260      0.281     -4.726      0.000      -1.876      -0.776
+==============================================================================
+Omnibus:                     3385.892   Durbin-Watson:                   1.325
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):           327813.358
+Skew:                          -2.873   Prob(JB):                         0.00
+Kurtosis:                      44.417   Cond. No.                         45.8
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+ESG coefficient: 0.050670 (p-value: 0.020475)
+VaR_95 coefficient: -1.325985 (p-value: 0.000002)
+STATISTICALLY SIGNIFICANT ESG EFFECT (p < 0.05)
+
+
+--- Model 3: REM ~ VaR_95 ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                    REM   R-squared:                       0.007
+Model:                            OLS   Adj. R-squared:                  0.006
+Method:                 Least Squares   F-statistic:                     29.49
+Date:                Fri, 03 Oct 2025   Prob (F-statistic):           5.92e-08
+Time:                        12:07:24   Log-Likelihood:                -2411.4
+No. Observations:                4500   AIC:                             4827.
+Df Residuals:                    4498   BIC:                             4840.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0616      0.013      4.774      0.000       0.036       0.087
+VaR_95        -1.4806      0.273     -5.430      0.000      -2.015      -0.946
+==============================================================================
+Omnibus:                     3375.098   Durbin-Watson:                   1.324
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):           325788.396
+Skew:                          -2.858   Prob(JB):                         0.00
+Kurtosis:                      44.290   Cond. No.                         44.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+VaR_95 coefficient: -1.480562 (p-value: 0.000000)
+STATISTICALLY SIGNIFICANT VaR_95 EFFECT (p < 0.05)
+
+DESCRIPTIVE STATISTICS - REM:
+Mean: 0.000000
+Standard Deviation: 0.414805
+Minimum: -7.083727
+Maximum: 3.071595
+Non-null observations: 4504
+
+============================================================
+  REGRESSION ANALYSIS FOR: DA
+============================================================
+Non-null observations for DA: 7064
+
+
+--- Model 1: DA ~ SP_500_ESG_Index ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                     DA   R-squared:                       0.000
+Model:                            OLS   Adj. R-squared:                 -0.000
+Method:                 Least Squares   F-statistic:                    0.4895
+Date:                Fri, 03 Oct 2025   Prob (F-statistic):              0.484
+Time:                        12:07:24   Log-Likelihood:                 991.27
+No. Observations:                7064   AIC:                            -1979.
+Df Residuals:                    7062   BIC:                            -1965.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+====================================================================================
+                       coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------
+Intercept           -0.0005      0.003     -0.209      0.834      -0.006       0.005
+SP_500_ESG_Index     0.0062      0.009      0.700      0.484      -0.011       0.023
+==============================================================================
+Omnibus:                     5733.805   Durbin-Watson:                   1.972
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):        151491303.435
+Skew:                          -1.985   Prob(JB):                         0.00
+Kurtosis:                     720.410   Cond. No.                         3.54
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+ESG coefficient: 0.006152 (p-value: 0.484176)
+Non-significant ESG effect
+
+
+--- Model 2: DA ~ SP_500_ESG_Index + VaR_95 ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                     DA   R-squared:                       0.001
+Model:                            OLS   Adj. R-squared:                  0.001
+Method:                 Least Squares   F-statistic:                     3.879
+Date:                Fri, 03 Oct 2025   Prob (F-statistic):             0.0207
+Time:                        12:07:24   Log-Likelihood:                 990.18
+No. Observations:                7053   AIC:                            -1974.
+Df Residuals:                    7050   BIC:                            -1954.
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+====================================================================================
+                       coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------
+Intercept            0.0133      0.006      2.301      0.021       0.002       0.025
+SP_500_ESG_Index     0.0007      0.009      0.076      0.939      -0.017       0.018
+VaR_95              -0.3058      0.113     -2.698      0.007      -0.528      -0.084
+==============================================================================
+Omnibus:                     5500.020   Durbin-Watson:                   1.973
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):        150829979.653
+Skew:                          -1.798   Prob(JB):                         0.00
+Kurtosis:                     719.402   Cond. No.                         45.5
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+ESG coefficient: 0.000690 (p-value: 0.939081)
+VaR_95 coefficient: -0.305759 (p-value: 0.006992)
+Non-significant ESG effect
+
+
+--- Model 3: DA ~ VaR_95 ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                     DA   R-squared:                       0.001
+Model:                            OLS   Adj. R-squared:                  0.001
+Method:                 Least Squares   F-statistic:                     7.754
+Date:                Fri, 03 Oct 2025   Prob (F-statistic):            0.00537
+Time:                        12:07:24   Log-Likelihood:                 990.18
+No. Observations:                7053   AIC:                            -1976.
+Df Residuals:                    7051   BIC:                            -1963.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.0134      0.005      2.465      0.014       0.003       0.024
+VaR_95        -0.3077      0.110     -2.785      0.005      -0.524      -0.091
+==============================================================================
+Omnibus:                     5499.473   Durbin-Watson:                   1.973
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):        150824297.027
+Skew:                          -1.798   Prob(JB):                         0.00
+Kurtosis:                     719.389   Cond. No.                         44.2
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+VaR_95 coefficient: -0.307681 (p-value: 0.005373)
+STATISTICALLY SIGNIFICANT VaR_95 EFFECT (p < 0.05)
+
+DESCRIPTIVE STATISTICS - DA:
+Mean: -0.000002
+Standard Deviation: 0.210313
+Minimum: -7.446447
+Maximum: 8.397735
+Non-null observations: 7064
+
+======================================================================
+📋 EXECUTIVE SUMMARY - ESG vs EARNINGS MANAGEMENT ANALYSIS
+======================================================================
+
+PROXIES ANALYZED: ['REM', 'DA']
+TOTAL OBSERVATIONS: 12550
+ESG FIRMS: 993
+NON-ESG FIRMS: 11557
+
+ANALYSIS COMPLETED!
+FILE ANALYZED: df_rem.xlsx
+======================================================================

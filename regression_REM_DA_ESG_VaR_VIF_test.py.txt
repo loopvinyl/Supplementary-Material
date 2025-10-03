@@ -1,0 +1,54 @@
+# ADD AFTER REGRESSIONS - MULTICOLLINEARITY ANALYSIS (VIF)
+print("\n" + "="*70)
+print("🔍 MULTICOLLINEARITY ANALYSIS (VIF)")
+print("="*70)
+
+from statsmodels.stats.outliers_influence import variance_inflation_factor
+
+def calculate_vif(data, variables):
+    """Calculate VIF for specified variables"""
+    vif_data = pd.DataFrame()
+    vif_data["Variable"] = variables
+    vif_data["VIF"] = [variance_inflation_factor(data[variables].values, i) 
+                       for i in range(len(variables))]
+    return vif_data
+
+# Check multicollinearity for each model
+try:
+    # Model 2: ESG + VaR_95
+    if all(var in df.columns for var in ['SP_500_ESG_Index', 'VaR_95']):
+        vif_model2 = calculate_vif(df.dropna(subset=['SP_500_ESG_Index', 'VaR_95']), 
+                                  ['SP_500_ESG_Index', 'VaR_95'])
+        print("VIF for Model 2 (ESG + VaR_95):")
+        print(vif_model2)
+        
+        # VIF interpretation
+        print("\n📊 VIF INTERPRETATION:")
+        for _, row in vif_model2.iterrows():
+            if row['VIF'] < 5:
+                status = "✅ LOW multicollinearity"
+            elif row['VIF'] < 10:
+                status = "⚠️  MODERATE multicollinearity"
+            else:
+                status = "❌ HIGH multicollinearity"
+            print(f"   {row['Variable']}: VIF = {row['VIF']:.2f} - {status}")
+            
+except Exception as e:
+    print(f"Error in VIF calculation: {e}")
+
+# Correlation between independent variables
+print(f"\n📈 CORRELATION BETWEEN EXPLANATORY VARIABLES:")
+try:
+    if all(var in df.columns for var in ['SP_500_ESG_Index', 'VaR_95']):
+        correlation = df[['SP_500_ESG_Index', 'VaR_95']].corr().iloc[0,1]
+        print(f"   ESG-VaR_95 correlation: {correlation:.4f}")
+        
+        if abs(correlation) < 0.3:
+            print("   ✅ Low correlation - multicollinearity not a problem")
+        elif abs(correlation) < 0.7:
+            print("   ⚠️  Moderate correlation - check VIF")
+        else:
+            print("   ❌ High correlation - potential multicollinearity issue")
+            
+except Exception as e:
+    print(f"Error in correlation calculation: {e}")

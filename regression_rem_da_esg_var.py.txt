@@ -1,0 +1,159 @@
+# script: py_rem_da_esg_var_analysis.py
+import pandas as pd
+import numpy as np
+import statsmodels.formula.api as smf
+import statsmodels.api as sm
+import warnings
+warnings.filterwarnings("ignore")
+
+# ============================
+# 1. Load Excel file
+# ============================
+file_path = '/content/df_rem.xlsx'
+df = pd.read_excel(file_path)
+print("File loaded successfully! Rows:", len(df))
+print("Available columns:", df.columns.tolist())
+
+# ============================
+# 2. Check if REM and DA proxies exist
+# ============================
+proxies = ['REM', 'DA']
+available_proxies = []
+
+for proxy in proxies:
+    if proxy in df.columns:
+        available_proxies.append(proxy)
+        print(f"✅ {proxy} found in dataset")
+    else:
+        print(f"❌ {proxy} not found in dataset")
+
+print(f"\n🎯 Proxies available for analysis: {available_proxies}")
+
+# ============================
+# 3. Run regressions for REM and DA
+# ============================
+for proxy in available_proxies:
+    print("\n" + "="*60)
+    print(f"  REGRESSION ANALYSIS FOR: {proxy}")
+    print("="*60)
+    
+    # Check for non-null data for the proxy
+    n_non_null = df[proxy].notna().sum()
+    print(f"Non-null observations for {proxy}: {n_non_null}")
+    
+    if n_non_null < 10:
+        print(f"⚠️  Insufficient observations for {proxy}. Skipping analysis.")
+        continue
+
+    # Model 1: ESG only
+    print(f"\n--- Model 1: {proxy} ~ SP_500_ESG_Index ---")
+    try:
+        model_1 = smf.ols(f'{proxy} ~ SP_500_ESG_Index', data=df).fit()
+        print(model_1.summary())
+        
+        # Save main results
+        esg_coef = model_1.params['SP_500_ESG_Index']
+        esg_pvalue = model_1.pvalues['SP_500_ESG_Index']
+        print(f"📈 ESG coefficient: {esg_coef:.6f} (p-value: {esg_pvalue:.6f})")
+        if esg_pvalue < 0.05:
+            print("🎯 STATISTICALLY SIGNIFICANT ESG EFFECT (p < 0.05)")
+        else:
+            print("🔍 Non-significant ESG effect")
+            
+    except Exception as e:
+        print(f"❌ Model 1 error: {e}")
+
+    # Model 2: ESG + VaR_95
+    print(f"\n--- Model 2: {proxy} ~ SP_500_ESG_Index + VaR_95 ---")
+    try:
+        if 'VaR_95' in df.columns:
+            model_2 = smf.ols(f'{proxy} ~ SP_500_ESG_Index + VaR_95', data=df).fit()
+            print(model_2.summary())
+            
+            # Save main results
+            esg_coef = model_2.params['SP_500_ESG_Index']
+            esg_pvalue = model_2.pvalues['SP_500_ESG_Index']
+            var_coef = model_2.params['VaR_95']
+            var_pvalue = model_2.pvalues['VaR_95']
+            
+            print(f"📈 ESG coefficient: {esg_coef:.6f} (p-value: {esg_pvalue:.6f})")
+            print(f"📊 VaR_95 coefficient: {var_coef:.6f} (p-value: {var_pvalue:.6f})")
+            
+            if esg_pvalue < 0.05:
+                print("🎯 STATISTICALLY SIGNIFICANT ESG EFFECT (p < 0.05)")
+            else:
+                print("🔍 Non-significant ESG effect")
+                
+        else:
+            print("⚠️  VaR_95 not found in dataset. Skipping Model 2.")
+            
+    except Exception as e:
+        print(f"❌ Model 2 error: {e}")
+
+    # Model 3: VaR_95 only
+    print(f"\n--- Model 3: {proxy} ~ VaR_95 ---")
+    try:
+        if 'VaR_95' in df.columns:
+            model_3 = smf.ols(f'{proxy} ~ VaR_95', data=df).fit()
+            print(model_3.summary())
+            
+            # Save main results
+            var_coef = model_3.params['VaR_95']
+            var_pvalue = model_3.pvalues['VaR_95']
+            
+            print(f"📊 VaR_95 coefficient: {var_coef:.6f} (p-value: {var_pvalue:.6f})")
+            
+            if var_pvalue < 0.05:
+                print("🎯 STATISTICALLY SIGNIFICANT VaR_95 EFFECT (p < 0.05)")
+            else:
+                print("🔍 Non-significant VaR_95 effect")
+                
+        else:
+            print("⚠️  VaR_95 not found in dataset. Skipping Model 3.")
+            
+    except Exception as e:
+        print(f"❌ Model 3 error: {e}")
+
+    # Descriptive statistics for the proxy
+    print(f"\n📊 DESCRIPTIVE STATISTICS - {proxy}:")
+    print(f"   Mean: {df[proxy].mean():.6f}")
+    print(f"   Standard Deviation: {df[proxy].std():.6f}")
+    print(f"   Minimum: {df[proxy].min():.6f}")
+    print(f"   Maximum: {df[proxy].max():.6f}")
+    print(f"   Non-null observations: {df[proxy].notna().sum()}")
+
+# ============================
+# 4. Executive Summary
+# ============================
+print("\n" + "="*70)
+print("📋 EXECUTIVE SUMMARY - ESG vs EARNINGS MANAGEMENT ANALYSIS")
+print("="*70)
+
+print(f"\n📊 PROXIES ANALYZED: {available_proxies}")
+print(f"📈 TOTAL OBSERVATIONS: {len(df)}")
+
+# Check if ESG is available
+if 'SP_500_ESG_Index' in df.columns:
+    n_esg = df[df['SP_500_ESG_Index'] == 1].shape[0]
+    n_non_esg = df[df['SP_500_ESG_Index'] == 0].shape[0]
+    print(f"🏢 ESG FIRMS: {n_esg}")
+    print(f"🏢 NON-ESG FIRMS: {n_non_esg}")
+
+# Check if VaR is available
+if 'VaR_95' in df.columns:
+    print(f"📉 VaR_95 AVAILABLE: Yes")
+    print(f"   VaR_95 Mean: {df['VaR_95'].mean():.6f}")
+else:
+    print(f"📉 VaR_95 AVAILABLE: No")
+
+print(f"\n✅ ANALYSIS COMPLETED!")
+print(f"📁 FILE ANALYZED: df_rem.xlsx")
+
+# Save dataset with results (optional)
+try:
+    df[['Ticker', 'Year', 'SP_500_ESG_Index', 'REM', 'DA', 'VaR_95']].to_csv('regression_analysis_sample.csv', index=False)
+    print(f"💾 Sample for verification saved: 'regression_analysis_sample.csv'")
+except Exception as e:
+    print(f"⚠️  Could not save sample: {e}")
+
+print("\n" + "="*70)
